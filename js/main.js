@@ -23,16 +23,25 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 /**
- * Load tours data from JSON file
+ * Load tours data from JSON file with error handling
  */
 async function loadToursData() {
     try {
         const response = await fetch('data/tours.json');
+        if (!response.ok) {
+            throw new Error(`HTTP error! status: ${response.status}`);
+        }
         const data = await response.json();
+        if (!data.tours || !Array.isArray(data.tours)) {
+            throw new Error('Invalid tours data format');
+        }
         allTours = data.tours;
-        console.log('Tours data loaded:', allTours.length, 'tours');
+        console.log('Tours data loaded successfully:', allTours.length, 'tours');
+        return true;
     } catch (error) {
         console.error('Error loading tours data:', error);
+        showToast('Failed to load tours data. Please refresh the page.', 'danger');
+        return false;
     }
 }
 
@@ -109,9 +118,11 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 document.querySelectorAll('.nav-link').forEach(link => {
     link.addEventListener('click', () => {
         const navbar = document.querySelector('.navbar-collapse');
-        if (navbar.classList.contains('show')) {
+        if (navbar && navbar.classList.contains('show')) {
             const toggler = document.querySelector('.navbar-toggler');
-            toggler.click();
+            if (toggler) {
+                toggler.click();
+            }
         }
     });
 });

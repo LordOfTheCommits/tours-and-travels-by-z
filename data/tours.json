@@ -4,6 +4,8 @@
             "id": 1,
             "name": "Paris City Tour",
             "location": "France",
+            "latitude": 48.8566,
+            "longitude": 2.3522,
             "duration": "5 days",
             "price": 1200,
             "image": "https://picsum.photos/500/400?random=1",
@@ -31,6 +33,8 @@
             "id": 2,
             "name": "Tokyo Adventure",
             "location": "Japan",
+            "latitude": 35.6762,
+            "longitude": 139.6503,
             "duration": "7 days",
             "price": 1850,
             "image": "https://picsum.photos/500/400?random=2",
@@ -60,6 +64,8 @@
             "id": 3,
             "name": "Bali Beach Escape",
             "location": "Indonesia",
+            "latitude": -8.6705,
+            "longitude": 115.2126,
             "duration": "6 days",
             "price": 950,
             "image": "https://picsum.photos/500/400?random=3",
@@ -88,6 +94,8 @@
             "id": 4,
             "name": "New York Metropolis",
             "location": "USA",
+            "latitude": 40.7128,
+            "longitude": -74.0060,
             "duration": "4 days",
             "price": 1100,
             "image": "https://picsum.photos/500/400?random=4",
@@ -114,6 +122,8 @@
             "id": 5,
             "name": "Swiss Alps Explorer",
             "location": "Switzerland",
+            "latitude": 46.6559,
+            "longitude": 7.9787,
             "duration": "8 days",
             "price": 2100,
             "image": "https://picsum.photos/500/400?random=5",
@@ -144,6 +154,8 @@
             "id": 6,
             "name": "Dubai Luxury Experience",
             "location": "UAE",
+            "latitude": 25.2048,
+            "longitude": 55.2708,
             "duration": "5 days",
             "price": 1650,
             "image": "https://picsum.photos/500/400?random=6",
@@ -171,6 +183,8 @@
             "id": 7,
             "name": "Barcelona Mediterranean",
             "location": "Spain",
+            "latitude": 41.3851,
+            "longitude": 2.1734,
             "duration": "4 days",
             "price": 890,
             "image": "https://picsum.photos/500/400?random=7",
@@ -197,6 +211,8 @@
             "id": 8,
             "name": "London Heritage Tour",
             "location": "United Kingdom",
+            "latitude": 51.5074,
+            "longitude": -0.1278,
             "duration": "5 days",
             "price": 1050,
             "image": "https://picsum.photos/500/400?random=8",
@@ -224,6 +240,8 @@
             "id": 9,
             "name": "Greece Island Hopping",
             "location": "Greece",
+            "latitude": 37.9838,
+            "longitude": 23.7275,
             "duration": "7 days",
             "price": 1450,
             "image": "https://picsum.photos/500/400?random=9",
@@ -253,6 +271,8 @@
             "id": 10,
             "name": "Thailand Cultural Journey",
             "location": "Thailand",
+            "latitude": 13.7563,
+            "longitude": 100.5018,
             "duration": "6 days",
             "price": 850,
             "image": "https://picsum.photos/500/400?random=10",
@@ -281,6 +301,8 @@
             "id": 11,
             "name": "Golden Triangle Discovery",
             "location": "Delhi",
+            "latitude": 28.7041,
+            "longitude": 77.1025,
             "category": "Heritage",
             "keywords": [
                 "delhi",
@@ -318,6 +340,8 @@
             "id": 12,
             "name": "Goa Beach Weekend",
             "location": "Goa",
+            "latitude": 15.2993,
+            "longitude": 73.8243,
             "category": "Beach",
             "keywords": [
                 "goa",
@@ -353,6 +377,8 @@
             "id": 13,
             "name": "Kerala Backwaters Retreat",
             "location": "Kerala",
+            "latitude": 9.9312,
+            "longitude": 76.2673,
             "category": "Relaxation",
             "keywords": [
                 "kerala",
@@ -389,6 +415,8 @@
             "id": 14,
             "name": "Darjeeling Hill Station",
             "location": "Darjeeling",
+            "latitude": 27.0360,
+            "longitude": 88.2605,
             "category": "Hill Station",
             "keywords": [
                 "darjeeling",
@@ -425,6 +453,8 @@
             "id": 15,
             "name": "Rishikesh Adventure Escape",
             "location": "Rishikesh",
+            "latitude": 30.0896,
+            "longitude": 78.2676,
             "category": "Adventure",
             "keywords": [
                 "rishikesh",
@@ -459,6 +489,8 @@
             "id": 16,
             "name": "Jaipur Heritage & Palace Trail",
             "location": "Jaipur",
+            "latitude": 26.9124,
+            "longitude": 75.7873,
             "category": "Heritage",
             "keywords": [
                 "jaipur",
@@ -492,6 +524,8 @@
             "id": 17,
             "name": "Leh Ladakh Adventure",
             "location": "Leh Ladakh",
+            "latitude": 34.1526,
+            "longitude": 77.5771,
             "category": "Adventure",
             "keywords": [
                 "leh",
@@ -529,6 +563,8 @@
             "id": 18,
             "name": "Manali Mountain Retreat",
             "location": "Manali",
+            "latitude": 32.2390,
+            "longitude": 77.1890,
             "category": "Hill Station",
             "keywords": [
                 "manali",
@@ -562,6 +598,9 @@
             "id": 19,
             "name": "Andaman Island Escape",
             "location": "Andaman",
+            "latitude": 11.7401,
+            "longitude": 92.7522,
+            "region": "South India",
             "category": "Beach",
             "keywords": [
                 "andaman",
@@ -592,6 +631,626 @@
                 "Local guide"
             ],
             "maxGroupSize": 24
+        },
+        {
+            "id": 20,
+            "name": "Varanasi Spiritual Journey",
+            "location": "Varanasi",
+            "latitude": 25.3209,
+            "longitude": 82.9789,
+            "region": "North India",
+            "category": "Spiritual",
+            "keywords": [
+                "varanasi",
+                "ganges",
+                "spiritual",
+                "holy city",
+                "uttar pradesh"
+            ],
+            "duration": "3 days",
+            "price": 16500,
+            "image": "https://picsum.photos/500/400?random=20",
+            "rating": 4.9,
+            "reviews": 156,
+            "description": "Experience the spiritual essence of Varanasi with Ganga Aarti, boat rides on holy waters, and ancient temples.",
+            "itinerary": [
+                "Day 1: Arrive in Varanasi. Evening Ganga Aarti ceremony.",
+                "Day 2: Pre-dawn boat ride, sunrise photography, local temples and Sarnath visit.",
+                "Day 3: Shopping at local bazaars and departure."
+            ],
+            "included": [
+                "2-night hotel stay",
+                "Daily breakfast",
+                "Ganga boat rides",
+                "Temple visits",
+                "Professional guide",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 25
+        },
+        {
+            "id": 21,
+            "name": "Mumbai Metro Explorer",
+            "location": "Mumbai",
+            "latitude": 19.0760,
+            "longitude": 72.8777,
+            "region": "West India",
+            "category": "Urban",
+            "keywords": [
+                "mumbai",
+                "bombay",
+                "gateway of india",
+                "marine drive",
+                "maharashtra"
+            ],
+            "duration": "3 days",
+            "price": 15200,
+            "image": "https://picsum.photos/500/400?random=21",
+            "rating": 4.6,
+            "reviews": 234,
+            "description": "Explore India's financial capital with iconic landmarks, beaches, Bollywood culture, and vibrant street food.",
+            "itinerary": [
+                "Day 1: Arrive in Mumbai. Gateway of India and Taj Mahal Palace tour.",
+                "Day 2: Marine Drive walk, Chowpatty Beach, film city tour.",
+                "Day 3: Local markets and shopping before departure."
+            ],
+            "included": [
+                "2-night hotel stay",
+                "Daily breakfast",
+                "City tours with guide",
+                "Boat rides",
+                "Bollywood film city visit",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 28
+        },
+        {
+            "id": 22,
+            "name": "Udaipur Romantic Getaway",
+            "location": "Udaipur",
+            "latitude": 24.5854,
+            "longitude": 73.7125,
+            "region": "North India",
+            "category": "Romance",
+            "keywords": [
+                "udaipur",
+                "lake",
+                "rajasthan",
+                "palace",
+                "romantic"
+            ],
+            "duration": "4 days",
+            "price": 22500,
+            "image": "https://picsum.photos/500/400?random=22",
+            "rating": 4.8,
+            "reviews": 189,
+            "description": "The Venice of the East - explore City Palace, Lake Palace, and enjoy romantic evening boat rides.",
+            "itinerary": [
+                "Day 1: Arrive in Udaipur. Evening boat ride at Lake Pichola.",
+                "Day 2: City Palace and Jagdish Temple tour.",
+                "Day 3: Day trip to Kumbhalgarh Fort.",
+                "Day 4: Local bazaars shopping and departure."
+            ],
+            "included": [
+                "3-night palace resort stay",
+                "Daily breakfast",
+                "Boat rides",
+                "Palace tours",
+                "Fort excursion",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 26
+        },
+        {
+            "id": 23,
+            "name": "Hampi Ancient Ruins Tour",
+            "location": "Hampi",
+            "latitude": 15.3350,
+            "longitude": 76.4789,
+            "region": "South India",
+            "category": "Heritage",
+            "keywords": [
+                "hampi",
+                "karnataka",
+                "ruins",
+                "vijayanagara",
+                "unesco"
+            ],
+            "duration": "3 days",
+            "price": 14200,
+            "image": "https://picsum.photos/500/400?random=23",
+            "rating": 4.7,
+            "reviews": 142,
+            "description": "Explore UNESCO World Heritage ancient ruins of Vijayanagara Empire with temples and bouldered landscapes.",
+            "itinerary": [
+                "Day 1: Arrive in Hampi. Evening exploration of bazaar area.",
+                "Day 2: Full day guided tour of temples, markets, and monuments.",
+                "Day 3: Sunrise photography and departure."
+            ],
+            "included": [
+                "2-night guesthouse stay",
+                "Daily breakfast",
+                "Guided archaeological tour",
+                "Temple visits",
+                "Local bicycle rides",
+                "Transfers"
+            ],
+            "maxGroupSize": 24
+        },
+        {
+            "id": 24,
+            "name": "Jaisalmer Golden Fort",
+            "location": "Jaisalmer",
+            "latitude": 26.9124,
+            "longitude": 70.9109,
+            "region": "North India",
+            "category": "Heritage",
+            "keywords": [
+                "jaisalmer",
+                "fort",
+                "rajasthan",
+                "desert",
+                "havelis"
+            ],
+            "duration": "3 days",
+            "price": 16800,
+            "image": "https://picsum.photos/500/400?random=24",
+            "rating": 4.6,
+            "reviews": 178,
+            "description": "Experience Rajasthan's desert charm with golden fort, havelis, camel safari and stunning sunsets.",
+            "itinerary": [
+                "Day 1: Arrive in Jaisalmer. Fort exploration and sunset view.",
+                "Day 2: Haveli tours and desert safari with camel rides.",
+                "Day 3: Local culture and departure."
+            ],
+            "included": [
+                "2-night desert resort stay",
+                "Daily breakfast",
+                "Fort guided tour",
+                "Camel safari",
+                "Bonfire dinner",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 28
+        },
+        {
+            "id": 25,
+            "name": "Mysore Palace & Wildlife",
+            "location": "Mysore",
+            "latitude": 12.2958,
+            "longitude": 76.6394,
+            "region": "South India",
+            "category": "Heritage",
+            "keywords": [
+                "mysore",
+                "palace",
+                "karnataka",
+                "wildlife",
+                "bandipur"
+            ],
+            "duration": "3 days",
+            "price": 13500,
+            "image": "https://picsum.photos/500/400?random=25",
+            "rating": 4.7,
+            "reviews": 165,
+            "description": "Visit the magnificent Mysore Palace and explore nearby wildlife sanctuaries with elephant and tiger spotting.",
+            "itinerary": [
+                "Day 1: Arrive in Mysore. Palace and Chamundi Hill visit.",
+                "Day 2: Bandipur National Park safari for wildlife viewing.",
+                "Day 3: Brindavan Gardens and departure."
+            ],
+            "included": [
+                "2-night palace-view hotel",
+                "Daily breakfast",
+                "Palace tours",
+                "Safari vehicles",
+                "Wildlife guide",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 26
+        },
+        {
+            "id": 26,
+            "name": "Shimla & Spiti Valley",
+            "location": "Shimla",
+            "latitude": 31.7724,
+            "longitude": 77.1739,
+            "region": "North India",
+            "category": "Adventure",
+            "keywords": [
+                "shimla",
+                "spiti",
+                "himachal",
+                "mountains",
+                "trekking"
+            ],
+            "duration": "6 days",
+            "price": 21500,
+            "image": "https://picsum.photos/500/400?random=26",
+            "rating": 4.8,
+            "reviews": 134,
+            "description": "Mountain adventure through Shimla, Kinnaur and Spiti with stunning Himalayan views and ancient monasteries.",
+            "itinerary": [
+                "Day 1: Arrive in Shimla. Mall Road exploration.",
+                "Day 2: Kinnaur scenic drive and Kaza village.",
+                "Day 3: Spiti Buddhist monasteries tour.",
+                "Day 4: Trekking and local villages.",
+                "Day 5: Jibhi waterfall and nature walks.",
+                "Day 6: Return to Shimla and departure."
+            ],
+            "included": [
+                "5-night mountain lodge stays",
+                "Daily breakfast",
+                "Mountain guide",
+                "Vehicle and driver",
+                "Monastery visits",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 20
+        },
+        {
+            "id": 27,
+            "name": "Ooty Tea Country Tour",
+            "location": "Ooty",
+            "latitude": 11.4102,
+            "longitude": 76.6955,
+            "region": "South India",
+            "category": "Nature",
+            "keywords": [
+                "ooty",
+                "nilgiris",
+                "tamil nadu",
+                "tea",
+                "hills"
+            ],
+            "duration": "4 days",
+            "price": 18500,
+            "image": "https://picsum.photos/500/400?random=27",
+            "rating": 4.7,
+            "reviews": 198,
+            "description": "Experience misty tea gardens, mountain railways, and serene hill station charm in the Nilgiris.",
+            "itinerary": [
+                "Day 1: Arrive in Ooty. Botanical Gardens visit.",
+                "Day 2: Tea factory tour and local village visit.",
+                "Day 3: Mountain train ride and Coonoor exploration.",
+                "Day 4: Lake relaxation and departure."
+            ],
+            "included": [
+                "3-night hill resort stay",
+                "Daily breakfast",
+                "Tea factory tour",
+                "Mountain train ride",
+                "Guided nature walks",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 25
+        },
+        {
+            "id": 28,
+            "name": "Kolkata Heritage Walk",
+            "location": "Kolkata",
+            "latitude": 22.5726,
+            "longitude": 88.3639,
+            "region": "East India",
+            "category": "Heritage",
+            "keywords": [
+                "kolkata",
+                "calcutta",
+                "west bengal",
+                "history",
+                "culture"
+            ],
+            "duration": "3 days",
+            "price": 12800,
+            "image": "https://picsum.photos/500/400?random=28",
+            "rating": 4.6,
+            "reviews": 156,
+            "description": "Explore India's cultural capital with colonial architecture, museums, temples and vibrant street culture.",
+            "itinerary": [
+                "Day 1: Arrive in Kolkata. Victoria Memorial and Indian Museum.",
+                "Day 2: Kali Temple, Hooghly River ghats, and local bazaars.",
+                "Day 3: Chinese cultural sites and departure."
+            ],
+            "included": [
+                "2-night heritage hotel",
+                "Daily breakfast",
+                "Museum entries",
+                "Local guided tours",
+                "Temple visits",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 24
+        },
+        {
+            "id": 29,
+            "name": "Pushkar Holy & Festival Town",
+            "location": "Pushkar",
+            "latitude": 26.4895,
+            "longitude": 74.5668,
+            "region": "North India",
+            "category": "Spiritual",
+            "keywords": [
+                "pushkar",
+                "rajasthan",
+                "camel fair",
+                "holy",
+                "sacred lake"
+            ],
+            "duration": "2 days",
+            "price": 11200,
+            "image": "https://picsum.photos/500/400?random=29",
+            "rating": 4.7,
+            "reviews": 145,
+            "description": "Visit the holy town of Pushkar with its sacred lake, temples, and experience the spiritual atmosphere.",
+            "itinerary": [
+                "Day 1: Arrive in Pushkar. Temple visiting and evening Aarti ceremony.",
+                "Day 2: Camel market and local culture exploration."
+            ],
+            "included": [
+                "1-night temple-view stay",
+                "Daily meals",
+                "Temple guide",
+                "Camel market tour",
+                "Spiritual evening ceremony",
+                "Transfers"
+            ],
+            "maxGroupSize": 22
+        },
+        {
+            "id": 30,
+            "name": "Sikkim Mountain Adventure",
+            "location": "Sikkim",
+            "latitude": 27.5330,
+            "longitude": 88.5122,
+            "region": "Northeast India",
+            "category": "Adventure",
+            "keywords": [
+                "sikkim",
+                "northeast",
+                "mountain",
+                "kanchenjunga",
+                "trekking"
+            ],
+            "duration": "5 days",
+            "price": 23500,
+            "image": "https://picsum.photos/500/400?random=30",
+            "rating": 4.9,
+            "reviews": 128,
+            "description": "Explore Sikkim's pristine mountains, Kanchenjunga views, Buddhist monasteries and organic farms.",
+            "itinerary": [
+                "Day 1: Arrive in Gangtok. City exploration.",
+                "Day 2: Tsomgo Lake and Baba Mandir visit.",
+                "Day 3: Kanyam tea gardens and viewpoint.",
+                "Day 4: Pemayangtse Monastery and Khecheopalri Lake.",
+                "Day 5: Local organic farms and departure."
+            ],
+            "included": [
+                "4-night hill resort",
+                "Daily breakfast",
+                "Mountain guide",
+                "Vehicle with driver",
+                "Monastery visits",
+                "Permits"
+            ],
+            "maxGroupSize": 18
+        },
+        {
+            "id": 31,
+            "name": "Ayodhya Divine Circuit",
+            "location": "Ayodhya",
+            "latitude": 26.8067,
+            "longitude": 82.0089,
+            "region": "North India",
+            "category": "Spiritual",
+            "keywords": [
+                "ayodhya",
+                "ram mandir",
+                "holy",
+                "uttar pradesh",
+                "temples"
+            ],
+            "duration": "3 days",
+            "price": 14500,
+            "image": "https://picsum.photos/500/400?random=31",
+            "rating": 4.8,
+            "reviews": 167,
+            "description": "Visit the magnificent Ram Mandir and explore the spiritual capital of India with ancient temples.",
+            "itinerary": [
+                "Day 1: Arrive in Ayodhya. Ram Mandir darshan and Sarayu River visit.",
+                "Day 2: Hanuman Garhi and other temples, local bazaars.",
+                "Day 3: Nearby pilgrim sites and departure."
+            ],
+            "included": [
+                "2-night temple-view hotel",
+                "Daily breakfast",
+                "Temple guide",
+                "Sarayu boat ride",
+                "Local spiritual tour",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 26
+        },
+        {
+            "id": 32,
+            "name": "Bangalore Tech & Culture",
+            "location": "Bangalore",
+            "latitude": 12.9716,
+            "longitude": 77.5946,
+            "region": "South India",
+            "category": "Urban",
+            "keywords": [
+                "bangalore",
+                "karnataka",
+                "tech",
+                "gardens",
+                "palaces"
+            ],
+            "duration": "3 days",
+            "price": 13800,
+            "image": "https://picsum.photos/500/400?random=32",
+            "rating": 4.6,
+            "reviews": 189,
+            "description": "Experience India's Silicon Valley with tech parks, gardens, palaces, and vibrant nightlife.",
+            "itinerary": [
+                "Day 1: Arrive in Bangalore. Vidhana Soudha and Cubbon Park.",
+                "Day 2: Tech park tour, Bangalore Palace, UB City.",
+                "Day 3: Shopping and nightlife before departure."
+            ],
+            "included": [
+                "2-night hotel stay",
+                "Daily breakfast",
+                "Palace tour",
+                "City guided tour",
+                "Tech park visit",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 28
+        },
+        {
+            "id": 33,
+            "name": "Maldives-Style Nainital Lakes",
+            "location": "Nainital",
+            "latitude": 29.3919,
+            "longitude": 79.4504,
+            "region": "North India",
+            "category": "Hill Station",
+            "keywords": [
+                "nainital",
+                "lake",
+                "uttarakhand",
+                "boating",
+                "mountains"
+            ],
+            "duration": "3 days",
+            "price": 12500,
+            "image": "https://picsum.photos/500/400?random=33",
+            "rating": 4.7,
+            "reviews": 198,
+            "description": "Relax by the pristine Naini Lake with boating, mall road shopping, and scenic mountain walks.",
+            "itinerary": [
+                "Day 1: Arrive in Nainital. Naini Lake boat ride.",
+                "Day 2: Mall Road stroll, Naina Devi Temple, viewpoint visit.",
+                "Day 3: Boat rides and departure."
+            ],
+            "included": [
+                "2-night lakeside hotel",
+                "Daily breakfast",
+                "Lake boat rides",
+                "Cable car rides",
+                "Local guided tours",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 25
+        },
+        {
+            "id": 34,
+            "name": "Gujrat Royal Heritage",
+            "location": "Ahmedabad",
+            "latitude": 23.0225,
+            "longitude": 72.5714,
+            "region": "West India",
+            "category": "Heritage",
+            "keywords": [
+                "ahmedabad",
+                "gujarat",
+                "heritage",
+                "temples",
+                "jain"
+            ],
+            "duration": "3 days",
+            "price": 12200,
+            "image": "https://picsum.photos/500/400?random=34",
+            "rating": 4.5,
+            "reviews": 134,
+            "description": "Explore Gujarat's heritage with ancient Jain temples, traditional architecture, and vibrant culture.",
+            "itinerary": [
+                "Day 1: Arrive in Ahmedabad. Old City walking tour.",
+                "Day 2: Jain temples, Calico Museum, Sabarmati Ashram.",
+                "Day 3: Local markets and departure."
+            ],
+            "included": [
+                "2-night heritage hotel",
+                "Daily breakfast",
+                "Guided heritage tours",
+                "Museum entries",
+                "Temple visits",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 24
+        },
+        {
+            "id": 35,
+            "name": "Rajasthan Desert Festival",
+            "location": "Bikaner",
+            "latitude": 28.0142,
+            "longitude": 71.8305,
+            "region": "North India",
+            "category": "Festival",
+            "keywords": [
+                "bikaner",
+                "rajasthan",
+                "camel",
+                "festival",
+                "palace"
+            ],
+            "duration": "4 days",
+            "price": 19800,
+            "image": "https://picsum.photos/500/400?random=35",
+            "rating": 4.6,
+            "reviews": 145,
+            "description": "Experience Bikaner's Camel Festival with desert culture, havelis, and royal palace tours.",
+            "itinerary": [
+                "Day 1: Arrive in Bikaner. Junagarh Fort tour.",
+                "Day 2: Camel festival and desert safari.",
+                "Day 3: Haveli tours and local bazaars.",
+                "Day 4: Departure."
+            ],
+            "included": [
+                "3-night palace hotel",
+                "Daily breakfast",
+                "Festival entry",
+                "Camel rides",
+                "Fort tours",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 28
+        },
+        {
+            "id": 36,
+            "name": "Gulmarg Alpine Adventure",
+            "location": "Gulmarg",
+            "latitude": 34.7892,
+            "longitude": 74.3955,
+            "region": "North India",
+            "category": "Adventure",
+            "keywords": [
+                "gulmarg",
+                "kashmir",
+                "skiing",
+                "alpine",
+                "meadow"
+            ],
+            "duration": "4 days",
+            "price": 21500,
+            "image": "https://picsum.photos/500/400?random=36",
+            "rating": 4.8,
+            "reviews": 156,
+            "description": "Experience alpine meadows, skiing, gondola rides and stunning mountain views in Gulmarg.",
+            "itinerary": [
+                "Day 1: Arrive in Gulmarg. Meadow exploration.",
+                "Day 2: Gondola rides to Alpather Lake.",
+                "Day 3: Trekking and nature photography.",
+                "Day 4: Departure."
+            ],
+            "included": [
+                "3-night alpine resort",
+                "Daily breakfast",
+                "Gondola rides",
+                "Trekking guide",
+                "Equipment rental",
+                "Airport transfers"
+            ],
+            "maxGroupSize": 22
         }
     ]
 }

@@ -19,6 +19,10 @@
     section {
         padding: 5rem 0;
     }
+
+    .tours-map-container {
+        height: 500px;
+    }
 }
 
 /* Large Screens (Laptops) */
@@ -33,6 +37,10 @@
 
     .display-4 {
         font-size: 2.5rem !important;
+    }
+
+    .tours-map-container {
+        height: 450px;
     }
 }
 
@@ -104,20 +112,42 @@
         max-width: 100%;
     }
 
+    /* Tours Map */
+    .tours-map-container {
+        height: 300px !important;
+        margin-bottom: 1.5rem;
+    }
+
+    .map-tour-chip {
+        padding: 0.4rem 0.8rem !important;
+        font-size: 0.85rem !important;
+    }
+
     /* Tour Cards */
     .tour-card {
         margin-bottom: 1rem;
+        border-radius: 16px !important;
     }
 
     .tour-card img {
-        height: 200px;
+        height: 180px !important;
+    }
+
+    .card-body {
+        padding: 1rem !important;
+    }
+
+    .card-title {
+        font-size: 1.1rem !important;
     }
 
     /* Form Elements */
     .form-control,
     .form-select {
-        font-size: 16px;
+        font-size: 16px !important;
         /* Prevents zoom on iOS */
+        padding: 0.7rem !important;
+        border-radius: 12px !important;
     }
 
     /* Sticky Elements */
@@ -128,13 +158,20 @@
 
     /* Buttons */
     .btn {
-        padding: 0.75rem 1.25rem;
-        font-size: 0.95rem;
+        padding: 0.65rem 1rem !important;
+        font-size: 0.9rem !important;
+        border-radius: 10px !important;
+        width: 100%;
     }
 
     .btn-lg {
-        padding: 0.75rem 1.5rem;
-        font-size: 1rem;
+        padding: 0.75rem 1.25rem !important;
+        font-size: 0.95rem !important;
+    }
+
+    .btn-sm {
+        padding: 0.5rem 0.75rem !important;
+        font-size: 0.85rem !important;
     }
 
     /* Sections */
@@ -154,8 +191,23 @@
         margin-bottom: 1rem;
     }
 
+    .filter-panel {
+        flex-direction: column;
+    }
+
+    /* Category chips */
+    .category-chips-panel {
+        flex-wrap: wrap !important;
+        gap: 0.5rem !important;
+    }
+
     /* Card Grid */
     .row.g-4>.col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .row.g-4>.col-lg-4 {
         flex: 0 0 100%;
         max-width: 100%;
     }
@@ -194,6 +246,27 @@
         display: flex;
         align-items: center;
         justify-content: center;
+    }
+
+    /* Improve spacing and padding */
+    .container {
+        padding: 0 1rem !important;
+    }
+
+    /* Hero Search Form */
+    form#heroSearch {
+        flex-direction: column !important;
+    }
+
+    form#heroSearch .col-md-5,
+    form#heroSearch .col-md-3,
+    form#heroSearch .col-md-1 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .hero-content {
+        padding: 1.5rem !important;
     }
 
     /* Modal/Card on Small Screens */
@@ -567,6 +640,144 @@
     /* Footer text */
     footer p {
         font-size: 0.8rem;
+    }
+}
+
+/* Mobile-First Enhancements for Better UX */
+/* Touch-friendly button sizes and spacing */
+@media (max-width: 768px) {
+
+    /* Minimum touch target size (48x48px) */
+    .btn,
+    button,
+    a.btn,
+    [role="button"] {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Improve spacing between interactive elements */
+    .btn+.btn,
+    button+button {
+        margin-left: 0.5rem;
+    }
+
+    /* Better form input sizing on mobile */
+    .form-control:focus,
+    .form-select:focus,
+    input:focus,
+    textarea:focus,
+    select:focus {
+        font-size: 16px;
+        /* Prevents iOS zoom */
+    }
+
+    /* Improved card spacing for mobile */
+    .card {
+        margin-bottom: 1.5rem;
+    }
+
+    .tour-card .card-body {
+        padding: 1.25rem !important;
+    }
+
+    /* Better tour grid spacing */
+    .row.g-4 {
+        gap: 1.5rem !important;
+    }
+
+    /* Improved modal sizing */
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+
+    /* Better filter panel layout */
+    .filter-panel {
+        padding: 1.5rem 0 !important;
+    }
+
+    .filter-panel .col-md-4,
+    .filter-panel .col-md-6 {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Improve image responsiveness */
+    .tour-card img,
+    .hero-panel-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Better pagination on mobile */
+    .pagination {
+        justify-content: center;
+    }
+
+    .page-link {
+        padding: 0.5rem 0.75rem;
+        min-width: 40px;
+        text-align: center;
+    }
+
+    /* Improve hero actions */
+    .hero-actions {
+        flex-direction: column;
+        gap: 1rem !important;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    /* Better spacing for form rows */
+    .row.g-2 {
+        gap: 1rem !important;
+    }
+
+    /* Improve category chips layout */
+    .category-chips-panel,
+    .d-flex.gap-2.flex-wrap {
+        gap: 0.75rem !important;
+        margin-bottom: 1rem;
+    }
+
+    /* Better badge sizing */
+    .badge {
+        display: inline-block;
+        padding: 0.5rem 0.75rem;
+        margin: 0.25rem;
+    }
+
+    /* Improve footer link spacing */
+    footer ul li {
+        margin-bottom: 0.75rem;
+    }
+
+    footer a {
+        display: inline-block;
+        padding: 0.5rem 0;
+    }
+
+    /* Better search bar layout */
+    form#heroSearch {
+        gap: 1rem !important;
+    }
+
+    /* Improve text readability */
+    p {
+        line-height: 1.6;
+    }
+
+    /* Better modal footer buttons */
+    .modal-footer .btn {
+        width: 100%;
+    }
+
+    .modal-footer .btn+.btn {
+        margin-left: 0;
+        margin-top: 0.5rem;
     }
 }
 

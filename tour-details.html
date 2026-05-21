@@ -109,24 +109,38 @@
                 return;
             }
 
-            try {
-                const response = await fetch('data/tours.json');
-                const data = await response.json();
-                const tour = data.tours.find(t => t.id == tourId);
+            // Wait for tours data to load from main.js
+            let attempts = 0;
+            while ((!allTours || allTours.length === 0) && attempts < 50) {
+                await new Promise(resolve => setTimeout(resolve, 100));
+                attempts++;
+            }
 
-                if (!tour) {
-                    document.getElementById('tourDetailsContainer').innerHTML = '<p class="text-center text-muted">Tour not found.</p>';
+            if (!allTours || allTours.length === 0) {
+                console.error('Failed to load tours data');
+                try {
+                    const response = await fetch('data/tours.json');
+                    const data = await response.json();
+                    allTours = data.tours;
+                } catch (error) {
+                    document.getElementById('tourDetailsContainer').innerHTML = '<p class="text-center text-muted">Error loading tour details. Please refresh the page.</p>';
+                    console.error('Error loading tour details:', error);
                     return;
                 }
-
-                displayTourDetails(tour, data.tours);
-                displayRelatedTours(tour, data.tours);
-            } catch (error) {
-                console.error('Error loading tour details:', error);
             }
+
+            const tour = allTours.find(t => t.id == tourId);
+
+            if (!tour) {
+                document.getElementById('tourDetailsContainer').innerHTML = '<p class="text-center text-muted">Tour not found.</p>';
+                return;
+            }
+
+            displayTourDetails(tour, allTours);
+            displayRelatedTours(tour, allTours);
         }
 
-        function displayTourDetails(tour, allTours) {
+        function displayTourDetails(tour, allToursData) {
             const container = document.getElementById('tourDetailsContainer');
             const rating = Array(5).fill(0).map((_, i) =>
                 `<i class="fas fa-star ${i < Math.floor(tour.rating) ? 'text-warning' : 'text-light'}"></i>`
@@ -177,7 +191,7 @@
                     <div class="col-lg-4">
                         <div class="card shadow-sm sticky-top" style="top: 80px;">
                             <div class="card-body">
-                                <h2 class="card-title fw-bold text-primary mb-3">$${tour.price.toLocaleString()}</h2>
+                                <h2 class="card-title fw-bold text-primary mb-3">₹${tour.price.toLocaleString('en-IN')}</h2>
                                 <p class="card-text text-muted">Per person</p>
                                 
                                 <div class="mb-3">
@@ -221,7 +235,7 @@
                             <h5 class="card-title fw-bold">${tour.name}</h5>
                             <p class="card-text text-muted small">${tour.location} • ${tour.duration}</p>
                             <div class="d-flex justify-content-between align-items-center">
-                                <span class="fw-bold text-primary">$${tour.price.toLocaleString()}</span>
+                                <span class="fw-bold text-primary">₹${tour.price.toLocaleString('en-IN')}</span>
                                 <span class="badge bg-warning text-dark">${tour.rating}★</span>
                             </div>
                             <a href="tour-details.html?id=${tour.id}" class="btn btn-outline-primary btn-sm w-100 mt-3">View Details</a>

@@ -68,21 +68,29 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 /**
- * Wait for tours data to be available
+ * Wait for tours data to be available with timeout and error handling
  */
 function waitForToursData() {
-    return new Promise((resolve) => {
+    return new Promise((resolve, reject) => {
+        let attempts = 0;
+        const maxAttempts = 50;
+
         const checkInterval = setInterval(() => {
+            attempts++;
             if (typeof allTours !== 'undefined' && allTours.length > 0) {
                 clearInterval(checkInterval);
                 resolve();
+            } else if (attempts >= maxAttempts) {
+                clearInterval(checkInterval);
+                console.warn('Tours data failed to load within timeout');
+                showToast('Warning: Tours data may not be loaded completely', 'warning');
+                resolve(); // Still resolve to prevent hang
             }
         }, 100);
 
-        // Timeout after 5 seconds
+        // Additional timeout after 5 seconds as fallback
         setTimeout(() => {
             clearInterval(checkInterval);
-            resolve();
         }, 5000);
     });
 }
@@ -399,13 +407,14 @@ function populateBookingPaymentModal(bookingData) {
     document.getElementById('bookingModalOrderId').textContent = bookingData.bookingId;
     document.getElementById('bookingModalDate').textContent = formatDate(bookingData.bookingDate);
     document.getElementById('bookingModalPassengersPayment').textContent = bookingData.numTravelers;
-    document.getElementById('bookingModalAmountPayment').textContent = '₹1.00';
-    document.getElementById('bookingModalTotal').textContent = '₹1.00';
+    const totalAmount = bookingData.total || (bookingData.subtotal || 0) + (bookingData.taxes || 0);
+    document.getElementById('bookingModalAmountPayment').textContent = '₹' + totalAmount.toLocaleString('en-IN', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+    document.getElementById('bookingModalTotal').textContent = '₹' + totalAmount.toLocaleString('en-IN', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
     document.getElementById('bookingModalSpecialRequests').textContent = bookingData.specialRequests || 'None';
     document.getElementById('bookingModalTourNameReceipt').textContent = bookingData.tour.name;
     document.getElementById('bookingModalTourInfoReceipt').textContent = `${bookingData.tour.location} • ${bookingData.tour.duration}`;
     document.getElementById('bookingModalPassengersReceipt').textContent = bookingData.numTravelers;
-    document.getElementById('bookingModalTotal').textContent = '₹1.00';
+    document.getElementById('bookingModalTotal').textContent = '₹' + totalAmount.toLocaleString('en-IN', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
 
     const paymentStep = document.getElementById('bookingPaymentStep');
     const receiptStep = document.getElementById('bookingReceiptStep');

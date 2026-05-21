@@ -248,9 +248,17 @@ function displayPagination(totalPages) {
 }
 
 /**
- * Go to specific page
+ * Go to specific page with bounds validation
  */
 function goToPage(page) {
+    const totalPages = Math.ceil(filteredTours.length / itemsPerPage) || 1;
+
+    // Validate page number is within bounds
+    if (page < 1 || page > totalPages || !Number.isInteger(page)) {
+        console.warn(`Invalid page number: ${page}. Valid range: 1-${totalPages}`);
+        return;
+    }
+
     currentPage = page;
     displayTours();
     window.scrollTo({ top: 0, behavior: 'smooth' });

@@ -121,7 +121,7 @@ function debounce(func, delay) {
 
 /**
  * Local Storage Manager
- * Safely manages localStorage operations
+ * Safely manages localStorage operations with quota error handling
  */
 const StorageManager = {
     set: (key, value) => {
@@ -129,6 +129,11 @@ const StorageManager = {
             localStorage.setItem(key, JSON.stringify(value));
             return true;
         } catch (error) {
+            if (error.name === 'QuotaExceededError' || error.name === 'NS_ERROR_DOM_QUOTA_REACHED') {
+                console.error('localStorage quota exceeded:', error);
+                showToast('Storage space full. Please clear browser cache.', 'danger');
+                return false;
+            }
             console.error('Storage error:', error);
             return false;
         }
